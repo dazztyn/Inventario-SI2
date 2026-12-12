@@ -15,9 +15,9 @@ El módulo es dueño del **maestro de productos** (`id_producto`) y del **stock 
 | e-Commerce / Ventas | [benjatorress/LesGo-ECommerce](https://github.com/benjatorress/LesGo-ECommerce) |
 | Logística | [ElMatsiii/ERP-Logistica](https://github.com/ElMatsiii/ERP-Logistica) |
 | Postventa | [JOT4JOT4/postventa](https://github.com/JOT4JOT4/postventa) |
-| CRM | _(agregar URL)_ |
-| Compras | _(agregar URL)_ |
-| Finanzas | _(agregar URL)_ |
+| CRM | [BrunoPrun0/compras_SI2](https://github.com/BrunoPrun0/compras_SI2) |
+| Compras | [Glaz-08/CRM-SisT2](https://github.com/Glaz-08/CRM-SisT2) |
+| Finanzas | [IgnacioCruzR/Modulo-finanzas](https://github.com/IgnacioCruzR/Modulo-finanzas) |
 
 ## Stack
 
